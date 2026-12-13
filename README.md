@@ -9,12 +9,16 @@
 ---
 ## 🧠 About Me
 
-- 🔭 I'm currently working on **AI Agents & RAG Systems**
-- 🌱 I'm currently learning **LangGraph & AI in Production**
-- 💬 Ask me about **LangChain, RAG, LangGraph, FastAPI, HuggingFace**
+- 🔭 I'm currently building **production-style AI agents** — RAG pipelines with guardrails, retrieval, and human escalation
+- 🌱 I'm currently learning **React + Django integration** — going full stack
+- 💬 Ask me about **LangChain, LangGraph, MCP, CRAG/Self-RAG/Adaptive RAG, FastAPI, Django, React**
 - ⚡ Fun fact: The entire internet is retrained into ChatGPT — yet it still hallucinates
 
+---
 
+## 📌 Featured Project
+
+**[Customer Support Agent](https://github.com/AbdulHaseeb790/Customer-Support-Agent)** — a fullstack RAG support agent (FastAPI + React) with a 4-node LangGraph pipeline: guardrail → retrieve → escalate → generate, grounded in business docs via Pinecone.
 
 ---
 
@@ -22,14 +26,38 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,sklearn,opencv,mysql,streamlit,git,github,docker&theme=dark)](https://skillicons.dev)
+**Languages & Core**
+
+[![Skills](https://skillicons.dev/icons?i=python,js,html,css,tailwind&theme=dark)](https://skillicons.dev)
+
+**Backend & Databases**
+
+[![Skills](https://skillicons.dev/icons?i=django,fastapi,postgres,redis&theme=dark)](https://skillicons.dev)
+
+**Frontend & DevOps**
+
+[![Skills](https://skillicons.dev/icons?i=react,vite,docker,git,github,linux&theme=dark)](https://skillicons.dev)
 
 <br/>
 
+**Agentic AI & RAG**
+
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-6E40C9?style=for-the-badge&logo=graphql&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6B35?style=for-the-badge&logo=robotframework&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-181717?style=for-the-badge&logo=anthropic&logoColor=white)
+
+<br/>
+
+**Vector DBs & AI Infra**
+
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+</div>
 
 ---
 
@@ -49,10 +77,11 @@
 
 ## 🚀 What I'm Building
 
-- 🤖 **AI Agents** — autonomous systems using LangChain & LangGraph
-- 📚 **RAG Pipelines** — retrieval-augmented generation with FAISS & vector DBs
-- ⚡ **FastAPI Backends** — production-ready APIs for AI-powered apps
-- 🖥️ **Streamlit UIs** — clean frontends for ML and AI demos
+- 🤖 **AI Agents & Multi-Agent Systems** — LangGraph (ReAct, HITL, subgraphs, supervisor pattern) & CrewAI
+- 🔌 **MCP Servers** — custom Model Context Protocol tools wired into agents
+- 📚 **RAG Pipelines** — Naive, CRAG, Self-RAG, Adaptive RAG with Pinecone/Qdrant/FAISS
+- ⚡ **Backends** — Django + DRF and FastAPI, with JWT auth, Celery, and Docker
+- 🖥️ **React Frontends** — real UIs wired to AI backends, not just demo notebooks
 
 ---
 
